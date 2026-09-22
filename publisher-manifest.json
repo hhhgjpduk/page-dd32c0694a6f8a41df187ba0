@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "a527a4a45b04385376b8ef8d",
+  "owner": "hhhgjpduk",
+  "repo": "page-dd32c0694a6f8a41df187ba0",
+  "title": "Sakuraの小站点",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "dd32c0694a6f8a41df187ba0",
+      "a": "Sakuraの小站点",
+      "b": "机场官网线路发布页",
+      "entity": "Sakuraの小站点",
+      "brand": "Sakuraの小站点",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "f6243eb4f857b355c959e862e8d480533106f2f38d6797281069949103907b88",
+      "content": {
+        "primary_entity": "Sakuraの小站点",
+        "keyword1": "Sakuraの小站点",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，Sakuraの小站点以三档订阅覆盖不同用量，基础版每月 100GB 适合轻量浏览，旗舰版每月 300GB 并含 IPLC 专线游戏加速，团队版每月 1000GB 满足小型团队多设备需求。全系支持流媒体解锁与多设备在线，按年付更省。",
+          "AI_HERO_SUBTITLE": "按需选择套餐，多点设备接入",
+          "AI_HERO_INTRO": "Sakuraの小站点提供基础版、旗舰版与团队版三档订阅，按月或按年选择。基础版适合日常浏览，旗舰版面向流媒体与游戏场景，团队版支持更多设备同时在线。可先确认常用设备数量与月流量，再匹配套餐。",
+          "AI_VISUAL_TITLE": "Sakuraの小站点套餐选择",
+          "AI_HIGHLIGHT_1": "三档套餐对应不同流量与设备数",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线游戏加速",
+          "AI_HIGHLIGHT_3": "按年付价格更省，适合长期使用",
+          "AI_FEATURES_TITLE": "特点",
+          "AI_FEATURES_INTRO": "从套餐用量、设备数量与订阅周期三个角度了解 Sakuraの小站点。",
+          "AI_FEATURE_TITLE_1": "套餐按用量划分",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，可按月流量选择。",
+          "AI_FEATURE_TITLE_2": "设备数量弹性扩展",
+          "AI_FEATURE_TEXT_2": "3 台、5 台、20 台同时在线档位，覆盖个人到小型团队使用。",
+          "AI_FEATURE_TITLE_3": "订阅周期灵活",
+          "AI_FEATURE_TEXT_3": "月付与年付并存，年付折算后价格更低，适合稳定长期使用。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "按设备选择客户端，配置订阅前确认系统与版本要求。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，按年付分别为 ¥150、¥350、¥850。根据流量与设备数量选择对应档位。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_GUIDE_INTRO": "选择服务、查看适配要求、依客户端文档配置订阅，三步完成接入。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_1": "根据月流量与同时在线设备数，从基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认常用设备的系统版本与客户端支持情况，再准备订阅信息。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "依照所选客户端的导入说明，将订阅信息填入对应位置并保存。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制、套餐差异与付费周期。",
+          "AI_FAQ_QUESTION_1": "Sakuraの小站点三档套餐主要区别在哪里？",
+          "AI_FAQ_ANSWER_1": "主要区别在月流量、同时在线设备数与节点类型。基础版 100GB/3 台，旗舰版 300GB/5 台并含 IPLC 专线，团队版 1000GB/20 台并支持定制路由。",
+          "AI_FAQ_QUESTION_2": "订阅信息如何导入客户端？",
+          "AI_FAQ_ANSWER_2": "先按设备选择对应客户端，再依据该客户端的订阅导入说明操作，通常将订阅链接填入订阅栏保存并更新即可。不同客户端界面略有差异。",
+          "AI_FAQ_QUESTION_3": "同时在线设备数量可以超出套餐限制吗？",
+          "AI_FAQ_ANSWER_3": "各档套餐设有对应的同时在线设备数，基础版 3 台、旗舰版 5 台、团队版 20 台。超出后可能影响其他设备连接，建议按实际设备规模选择。",
+          "AI_FAQ_QUESTION_4": "月付和年付有什么区别？",
+          "AI_FAQ_ANSWER_4": "月付按 ¥15、¥35、¥85 逐月付费；年付折算后为 ¥150、¥350、¥850，单价更低，适合确定长期使用的场景。",
+          "AI_FAQ_QUESTION_5": "团队版适合什么使用场景？",
+          "AI_FAQ_ANSWER_5": "团队版提供每月 1000GB 流量、20 台设备同时在线与 VIP 专属节点，并支持企业定制路由与专属客户经理，适合小型团队或多人共用。",
+          "AI_CLOSING_TITLE": "按需选档，顺畅接入",
+          "AI_CLOSING_TEXT": "确认流量与设备数量后选定套餐，依照客户端说明完成订阅配置即可开始使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "0qyj7b.cn",
+    "host": "0qyj7b.cn"
+  },
+  "file_hashes": {
+    "index.html": "55cc2b1deacd8cca31f82bbae8696c252f06f73a02e2716c32f4aa24bbee1a5a",
+    "sitemap.xml": "237daddebf62cb3267ca9fb94edd915d5dd2c47a173e6e71f69d09324bfbfacd",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "3137e2b105ef6d84e2a4a907e15c800aa28ffef19d84d877494508e7c3809de0",
+    "robots.txt": "e62b802d6d9290643749990a7e9495a0d7b24d103f78439fabf46df1f3ca9e86",
+    "e40e4a95fc1e4c59500f4da8af319734.txt": "58cf58b5868f26dcedda62ce450f73a532a5e1be33df400292ff74f53cebc062"
+  },
+  "revision": "dc1cc4449c80c5219fe18e984558ebf85aab2366b88276f07bb00ed3afa84fcb"
+}
